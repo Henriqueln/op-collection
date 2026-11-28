@@ -1604,5 +1604,21 @@ export const TournamentsData = [
         ],
         location: 'Lisboa'
     },
+    {
+        leader: LeaderEnum.GP_FRANKY,
+        store: StoresEnum.VERSUS,
+        tournamentType: TournamentType.LocalMedium,
+        players: 17,
+        placement: 2, 
+        set: FormatEnum.OP18,
+        date: new Date('2026-11-28').getTime(), 
+        rounds: [
+            { number: 1, opponent: LeaderEnum.BY_SPANDAM, wonDice: false, won: true },
+            { number: 2, opponent: LeaderEnum.BLUE_ROCKS, wonDice: false, won: true },
+            { number: 3, opponent: LeaderEnum.BLUE_ROCKS, wonDice: false, won: true },
+            { number: 4, opponent: LeaderEnum.BLUE_ALL_SUNDAY, wonDice: false, won: false },
+        ],
+        location: 'Lisboa'
+    },
 
 ]
