@@ -1620,5 +1620,19 @@ export const TournamentsData = [
         ],
         location: 'Lisboa'
     },
+    {
+        leader: LeaderEnum.RU_KAROO,
+        store: StoresEnum.PTMERCH,
+        tournamentType: TournamentType.LocalSmall,
+        players: 6,
+        placement: 4, 
+        set: FormatEnum.OP18,
+        date: new Date('2026-11-29').getTime(), 
+        rounds: [
+            { number: 1, opponent: LeaderEnum.PB_GUNKO, wonDice: false, won: true },
+            { number: 2, opponent: LeaderEnum.BY_SPANDAM, wonDice: false, won: false },
+        ],
+        location: 'Lisboa'
+    },
 
 ]
