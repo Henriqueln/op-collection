@@ -66,6 +66,8 @@ export const sourcesOptions = [
   'AA - ST34',
   'AA - ST35',
   'AA - ST36',
+  'AA - ST37',
+  'AA - ST38',
   'Bandai Cards Fest 2025',
   'Bandai Cards Fest 2026',
   'Base Shop (JP)',
@@ -285,4 +287,6 @@ export const sourcesOptions = [
   'Extra Grand Battle Vol. 1',
   'Illustration Box Vol. 7',
   'Illustration Box Vol. 8',
+  'Illustration Box Vol. 9',
+  'Illustration Box Vol. 10',
 ];

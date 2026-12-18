@@ -1634,5 +1634,51 @@ export const TournamentsData = [
         ],
         location: 'Lisboa'
     },
+    {
+        leader: LeaderEnum.RU_KAROO,
+        store: StoresEnum.FELLOWSHIP,
+        tournamentType: TournamentType.LocalSmall,
+        players: 8,
+        placement: 4, 
+        set: FormatEnum.OP18,
+        date: new Date('2026-12-01').getTime(), 
+        rounds: [
+            { number: 1, opponent: LeaderEnum.ACE_LUFFY, wonDice: false, won: false },
+            { number: 2, opponent: LeaderEnum.BY_SPANDAM, wonDice: false, won: true },
+            { number: 3, opponent: LeaderEnum.RU_KAROO, wonDice: false, won: true },
+        ],
+        location: 'Lisboa'
+    },
+    {
+        leader: LeaderEnum.GP_FRANKY,
+        store: StoresEnum.LOTUS_MARKET,
+        tournamentType: TournamentType.StoreTreasureCup,
+        players: 10,
+        placement: 4, 
+        set: FormatEnum.OP18,
+        date: new Date('2026-12-12').getTime(), 
+        rounds: [
+            { number: 1, opponent: LeaderEnum.RP_LUFFY, wonDice: false, won: false },
+            { number: 2, opponent: LeaderEnum.BLUE_ROCKS, wonDice: false, won: true },
+            { number: 3, opponent: LeaderEnum.BLUE_BUGGY, wonDice: false, won: true },
+            { number: 4, opponent: LeaderEnum.BYE, wonDice: false, won: true },
+        ],
+        location: 'Lisboa'
+    },
+    {
+        leader: LeaderEnum.GP_FRANKY,
+        store: StoresEnum.PLAYERS_SPOT,
+        tournamentType: TournamentType.StoreTreasureCup,
+        players: 10,
+        placement: 3, 
+        set: FormatEnum.OP18,
+        date: new Date('2026-12-13').getTime(), 
+        rounds: [
+            { number: 1, opponent: LeaderEnum.RED_LAW, wonDice: false, won: true },
+            { number: 2, opponent: LeaderEnum.RED_LAW, wonDice: false, won: true },
+            { number: 3, opponent: LeaderEnum.GU_LUFFY, wonDice: false, won: false },
+        ],
+        location: 'Lisboa'
+    },
 
 ]

@@ -427,7 +427,8 @@ export enum StoresEnum {
   LOTUS_MARKET,
   MERCADIA,
   GAMERSWORLD,
-  ZENITH
+  ZENITH,
+  FELLOWSHIP
 }
 
 export const Stores = [
@@ -449,6 +450,7 @@ export const Stores = [
   { name: 'Mercadia', location: 'pt', id: StoresEnum.MERCADIA },
   { name: 'Gamers World', location: 'ie', id: StoresEnum.GAMERSWORLD },
   { name: 'Zenith Game Store', location: 'pt', id: StoresEnum.ZENITH },
+  { name: 'Fellowship Games', location: 'pt', id: StoresEnum.FELLOWSHIP }
 ]
 
 export function getTournamentScore(
