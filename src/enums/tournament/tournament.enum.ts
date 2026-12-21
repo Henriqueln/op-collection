@@ -232,6 +232,8 @@ export enum LeaderEnum {
   BLUE_ALL_SUNDAY = 'OP18-041',
   PB_GUNKO = 'OP18-060',
   BY_SPANDAM = 'OP18-060',
+  UB_CROCODILE = 'ST38-001',
+  RU_LUFFY = 'ST38-001',
 }
 
 export const leaders: Leader[] = [
@@ -376,6 +378,8 @@ export const leaders: Leader[] = [
   createLeader('Miss All Sunday', COLOR.BLUE, COLOR.BLUE, LeaderEnum.BLUE_ALL_SUNDAY),
   createLeader('Saint Gunko', COLOR.PURPLE, COLOR.BLACK, LeaderEnum.PB_GUNKO),
   createLeader('Spandam', COLOR.BLACK, COLOR.YELLOW, LeaderEnum.BY_SPANDAM),
+  createLeader('Mr. 0 Crocodile', COLOR.BLUE, COLOR.BLACK, LeaderEnum.UB_CROCODILE),
+  createLeader('Monkey D. Luffy', COLOR.RED, COLOR.BLUE, LeaderEnum.RU_LUFFY),
 ]
 
 export enum FormatEnum {

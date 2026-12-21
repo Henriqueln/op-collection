@@ -1680,5 +1680,21 @@ export const TournamentsData = [
         ],
         location: 'Lisboa'
     },
+    {
+        leader: LeaderEnum.GP_FRANKY,
+        store: StoresEnum.LOTUS_MARKET,
+        tournamentType: TournamentType.LocalMedium,
+        players: 10,
+        placement: 8, 
+        set: FormatEnum.OP18,
+        date: new Date('2026-12-17').getTime(), 
+        rounds: [
+            { number: 1, opponent: LeaderEnum.GREEN_SHANKS, wonDice: false, won: true },
+            { number: 2, opponent: LeaderEnum.RU_KAROO, wonDice: false, won: false },
+            { number: 3, opponent: LeaderEnum.UY_BOA, wonDice: false, won: true },
+            { number: 4, opponent: LeaderEnum.BLUE_ALL_SUNDAY, wonDice: false, won: false },
+        ],
+        location: 'Lisboa'
+    },
 
 ]
