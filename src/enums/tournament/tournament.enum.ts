@@ -233,7 +233,7 @@ export enum LeaderEnum {
   PB_GUNKO = 'OP18-060',
   BY_SPANDAM = 'OP18-060',
   UB_CROCODILE = 'ST38-001',
-  RU_LUFFY = 'ST38-001',
+  RU_LUFFY = 'ST37-001',
 }
 
 export const leaders: Leader[] = [
